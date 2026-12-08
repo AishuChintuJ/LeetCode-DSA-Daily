@@ -12,6 +12,7 @@
 10. LongestSubstringWithoutRepeatingCharacters - Variable Size Sliding Window + HashSet[O(n), O(min(n, character set size))]
 11. MinimumSizeSubarraySum - Variable Size Sliding Window[O(n), O(1)]
 12. MaximumNumberOfVowels - Fixed Size Sliding Window[O(n), O(1)]
+13. Valid Parentheses 
 
 **Language:** Java  
 **Platform:** LeetCode  
